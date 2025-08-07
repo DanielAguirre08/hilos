@@ -7,7 +7,7 @@ public class Tercer_ejercicio extends Thread {
          for(int i=1;i<11;i++) {
 
              System.out.println("B");
-
+///  pala
              try {
                  Thread.sleep(100);
              }catch (InterruptedException e){
